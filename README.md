@@ -479,7 +479,7 @@ Each user controls their own view independently:
 
 - ✅ Approve/reject pending user registrations (weekly check)
 - ✅ Configure global settings (registration on/off, project limits, site name)
-- ✅ Manage user offboarding (delete user; projects stay)
+- ✅ Manage user offboarding (delete user; projects deleted)
 - ✅ Promote power users to admin if needed
 - ✅ Reset a teammate's password from the Admin Panel when they get locked out (signs them out of all sessions; they log in with the new password)
 
